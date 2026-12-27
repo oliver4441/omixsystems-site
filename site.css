@@ -191,3 +191,9 @@ html[data-theme="light"] .theme-toggle{background:rgba(244,241,234,.9);color:#55
   .theme-toggle{right:16px;bottom:80px}
   .whatsapp-btn{right:16px;bottom:16px}
 }
+
+/* OMIX social + ecosystem footer */
+.footer-social .footer-network-heading{margin-top:24px}
+.footer-social a{display:inline-flex;align-items:center;gap:7px}
+.footer-social a:hover{color:var(--accent)}
+@media(max-width:760px){.footer-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:30px}.footer-brand{grid-column:1/-1}}
