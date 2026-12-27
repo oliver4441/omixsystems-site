@@ -19,14 +19,14 @@ footer{background:var(--ink);color:var(--paper);padding:55px 0 25px}.footer-grid
 
 /* Founder profile */
 .founder-section{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line);color:var(--text)}
-.founder-grid{display:grid;grid-template-columns:1fr;gap:28px;align-items:center}
-.founder-photo{width:100%;max-width:420px;aspect-ratio:4/5;object-fit:cover;object-position:center 38%;border:1px solid var(--line);border-radius:3px;background:var(--surface-2);box-shadow:0 18px 48px rgba(0,0,0,.24)}
+.founder-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:28px;align-items:center}
+
 .founder-copy{max-width:680px}
 .founder-copy h2{font-size:clamp(2.7rem,6vw,5.2rem);line-height:.9;letter-spacing:-.065em;margin:12px 0 20px;color:var(--text)}
 .founder-copy p{font-size:1.08rem;color:var(--muted);margin:0 0 16px}
 .founder-role{display:inline-block;background:transparent;border:1px solid rgba(201,164,108,.42);border-radius:2px;color:var(--accent);padding:7px 10px;font:600 .72rem 'IBM Plex Mono',monospace;letter-spacing:.08em}
 .founder-copy .number{color:var(--accent)}
-@media(min-width:850px){.founder-grid{grid-template-columns:minmax(280px,.8fr) minmax(0,1.2fr);gap:64px}.founder-photo{justify-self:center}}
+
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://omixsystems.store/#organization","name":"OMIX Digital Solutions","alternateName":"OMIX","url":"https://omixsystems.store/","logo":"https://omixsystems.store/omix-logo.svg","description":"Software, SaaS, business systems and digital infrastructure company based in Kenya.","email":"omixsystems@gmail.com","telephone":"+254768213649","address":{"@type":"PostalAddress","addressLocality":"Kericho","addressCountry":"KE"},"sameAs":["https://facebook.com/100513223107010","https://www.tiktok.com/@marvelmiscellany123","https://www.youtube.com/@OMIXDIGITAL","https://www.linkedin.com/in/gideon-langat-5b32b3301","https://github.com/oliver4441"],"founder":{"@id":"https://omixsystems.store/#founder"}}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","@id":"https://omixsystems.store/#website","name":"OMIX Digital Solutions","alternateName":"OMIX","url":"https://omixsystems.store/","publisher":{"@id":"https://omixsystems.store/#organization"}}</script>
 <style id="highlight-contrast">.hero-copy strong,.eyebrow,.nav-links a:hover,.nav-links a.active,.nav-mobile-btn,.nav-mobile-menu a:hover,.btn-acid,.service-card:nth-child(2),.pricing-card.popular{color:#111!important}.hero-copy strong{text-shadow:none}</style>
@@ -34,7 +34,7 @@ footer{background:var(--ink);color:var(--paper);padding:55px 0 25px}.footer-grid
      crossorigin="anonymous"></script>
 <meta name="google-adsense-account" content="ca-pub-2597448028967441">
 <script>function loadScript(a){var b=document.getElementsByTagName("head")[0],c=document.createElement("script");c.type="text/javascript",c.src="https://tracker.metricool.com/resources/be.js",c.onreadystatechange=a,c.onload=a,b.appendChild(c)}loadScript(function(){beTracker.t({hash:"c07b9375f74328c8776ad79a95c08773"})});</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","@id":"https://omixsystems.store/#founder","name":"Langat Gideon","jobTitle":"Founder and Chief Executive Officer","url":"https://admin.omixsystems.store","image":"https://omixsystems.store/assets/langat-gideon-founder.jpg","worksFor":{"@id":"https://omixsystems.store/#organization"},"sameAs":["https://admin.omixsystems.store","https://github.com/oliver4441"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","@id":"https://omixsystems.store/#founder","name":"Langat Gideon","jobTitle":"Founder and Chief Executive Officer","url":"https://admin.omixsystems.store","worksFor":{"@id":"https://omixsystems.store/#organization"},"sameAs":["https://admin.omixsystems.store","https://github.com/oliver4441"]}</script>
 </head>
 <body>
 <nav id="navbar"><div class="wrap nav-inner"><a class="nav-logo" aria-label="OMIX Digital Solutions home" href="#home">OMIX <span>DIGITAL SOLUTIONS</span></a><div class="nav-links"><a href="#home" class="active">Home</a><a href="products.html">Products</a><a href="services.html">Services</a><a href="company.html">Company</a><a href="cases.html">Work</a><a href="infrastructure.html">Infrastructure</a><a href="labs.html">Labs</a><a href="support.html">Support</a><a href="quote.html" class="nav-cta">Contact</a><a href="journal/">Journal</a></div><button class="nav-mobile-btn" id="mobile-menu-btn" aria-label="Toggle menu"><svg id="menu-icon-open" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16"/></svg><svg id="menu-icon-close" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" style="display:none"><path stroke-linecap="round" d="M6 18L18 6M6 6l12 12"/></svg></button></div><div class="wrap nav-mobile-menu" id="mobile-menu"><a href="#home">Home</a><a href="products.html">Products</a><a href="services.html">Services</a><a href="company.html">Company</a><a href="cases.html">Selected Work</a><a href="infrastructure.html">Infrastructure</a><a href="labs.html">Labs</a><a href="support.html">Support</a><a href="quote.html" class="nav-cta">Contact</a><a href="journal/">Journal</a></div></nav>
@@ -42,9 +42,7 @@ footer{background:var(--ink);color:var(--paper);padding:55px 0 25px}.footer-grid
 <section id="about"><div class="wrap"><div class="section-head"><div><span class="number">02</span><h2 class="section-title">THE COMPANY<br>BEHIND THE SYSTEMS.</h2></div><p class="section-intro">OMIX Digital Solutions is a software company combining product development with client engineering. We build systems that are designed to operate, scale and remain maintainable.</p></div><div class="manifesto"><div class="manifesto-item"><h3>01 / PRODUCT</h3><p>We create digital products with clear users, measurable value and room for recurring revenue.</p></div><div class="manifesto-item"><h3>02 / ENGINEERING</h3><p>Web apps, APIs, dashboards and integrations are built around dependable architecture and maintainable code.</p></div><div class="manifesto-item"><h3>03 / OPERATIONS</h3><p>Deployment, integrations, monitoring and ongoing improvement are treated as part of the product.</p></div><div class="manifesto-item"><h3>04 / ORIGIN</h3><p>Built in Kericho, Kenya with a delivery standard intended for clients and users anywhere.</p></div></div></div></section>
 
 <section id="founder" class="founder-section" aria-labelledby="founder-heading">
-  <div class="wrap founder-grid">
-    <img class="founder-photo" src="/assets/langat-gideon-founder.jpg" alt="Langat Gideon, Founder and Chief Executive Officer of OMIX Digital Solutions" width="640" height="800" loading="lazy" decoding="async">
-    <div class="founder-copy">
+  <div class="wrap founder-grid"><div class="founder-copy">
       <span class="number">03 / LEADERSHIP</span>
       <span class="founder-role">FOUNDER &amp; CHIEF EXECUTIVE OFFICER</span>
       <h2 id="founder-heading">LANGAT GIDEON.</h2>
